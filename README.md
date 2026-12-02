@@ -2,10 +2,9 @@
 
 A purpose-spending platform in development. The product is designed to help people allocate funds for defined purposes and enable controlled spending with approved businesses.
 
-> **Project status (14 November 2026):** XpressPay has supplied the requested sandbox integration details. Payment gateway integration is in progress; sandbox transaction and split-report verification are still pending.
+> **Project status (2 December 2026):** The full screen/UI design is complete. Dashboard design is in progress. Developers are close to completing the XpressPay payment integration, while the app developer has also made good progress. Payment completion, end-to-end testing and release readiness have not yet been confirmed.
 
 ## Problem
-
 Giving someone money for a specific purpose does not guarantee that the money will be used as intended. Perk Palooza explores purpose-based funding, controlled spending, redemption verification and transaction records.
 
 ## Core product areas
@@ -13,7 +12,7 @@ Giving someone money for a specific purpose does not guarantee that the money wi
 - Purpose-based fund allocation and card creation
 - Spending restrictions and expiry
 - Approved-business onboarding and redemption
-- XpressPay checkout and split-account payment integration (currently in progress)
+- XpressPay checkout and split-account payment integration (nearing completion; verification pending)
 - Transaction records, notifications and operational audit trail
 - Business float, settlement and reconciliation
 - Cashback and physical-card capabilities, subject to unresolved scope decisions
@@ -34,12 +33,12 @@ The Product Requirements Document (PRD) is the source of truth for requirements.
 
 ## Current priorities
 
-1. Complete the XpressPay checkout and split-account integration in the sandbox.
-2. Verify the business ID to XpressPay subaccount ID mapping.
-3. Obtain approval and apply the pending index-rename migration, then confirm the Django system check.
-4. Coordinate an authorised sandbox payment and verify the resulting transaction and split report.
-5. Review the PRD and agree the MVP scope.
-6. Resolve launch-blocking product and operational questions.
+1. Complete the XpressPay checkout and split-account integration.
+2. Run authorised sandbox transactions and verify transaction records and split reports.
+3. Continue dashboard design and complete the remaining app development work.
+4. Review the PRD and agree the MVP scope.
+5. Resolve launch-blocking product and operational questions.
+6. Complete end-to-end testing, QA sign-off and production-readiness review.
 7. Keep implementation, testing and release claims tied to verifiable work.
 
 ## Team coordination
@@ -48,7 +47,7 @@ Paul Ifeanyichukwu Gabriel coordinates requirements, tasks and progress as Team 
 
 ## Technology and payment integration
 
-XpressPay is the current payment gateway integration being worked on. The team has received XpressPay test credentials, confirmed Debug checkout and split-account sandbox URLs, and the business-to-subaccount mapping. Sandbox verification remains pending. Sensitive credentials must be stored outside the repository in approved secret storage or environment variables.
+XpressPay is the current payment gateway. As of 2 December 2026, the developers are close to completing the payment integration. The earlier XpressPay sandbox details and business-to-subaccount mapping were received; successful end-to-end sandbox verification, transaction checks and split-report confirmation are still to be documented. Sensitive credentials must be stored outside the repository in approved secret storage or environment variables.
 
 ## Security and confidentiality
 
