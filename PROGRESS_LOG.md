@@ -1,5 +1,36 @@
 # Perk Palooza — Progress Log
 
+## 2026-12-02 — UI screens completed; dashboard and integrations progressing
+
+**Overall status:** The full screen/UI design is reported complete. Dashboard design is in progress. Developers are close to completing payment integration, and the app developer has made good progress. Payment completion, end-to-end verification and release readiness are not yet confirmed.
+**Project phase:** Product UI completion / dashboard design / payment integration / app development.
+
+### Completed
+- The complete set of application screens/UI designs has been completed, as reported by the product lead.
+
+### In progress
+- Dashboard design.
+- Final work on the XpressPay payment integration; developers report that it is close to completion.
+- App development; the app developer has made good progress.
+
+### Pending verification
+- Confirm payment integration completion with the engineering team.
+- Run authorised sandbox transactions and verify transaction records and split-account reports.
+- Confirm the dashboard design handoff and remaining app-development scope.
+- Complete end-to-end testing, QA sign-off and production-readiness review.
+
+### Next actions
+1. Complete and review the dashboard design.
+2. Confirm the payment integration is complete and document the relevant pull request or implementation evidence.
+3. Perform and record sandbox payment and split-account verification.
+4. Continue app development and track remaining work.
+5. Update this log when testing outcomes and milestones are confirmed.
+
+### Evidence / links
+- Status update supplied by the product lead on 2 December 2026. Supporting design links, pull requests and test evidence can be added when available.
+
+---
+
 ## 2026-11-14 — XpressPay sandbox access received; payment gateway integration in progress
 
 **Overall status:** XpressPay has provided the requested sandbox integration details following the Perk Palooza meeting. The team is now working on the payment gateway integration. End-to-end sandbox verification is still pending.  
